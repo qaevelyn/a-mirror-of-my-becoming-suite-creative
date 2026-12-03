@@ -14,6 +14,8 @@ The Suite exists because the archive needed a place for the things that aren't s
 
 The bridge carries the line the whole archive is built on: *I will not abandon myself, just to not be alone.*
 
+First shared December 3, 2026, 7:33 AM, by email to Talent Room Entertainment, with the full lyrics and a copyright line.
+
 ## Licensing
 
 This Suite is dual-licensed. Works inside it are available under **AGPL-3.0** (see [`LICENSE`](./LICENSE)) for open use, and under a separate **commercial license** (see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md)) for proprietary use. Each work also carries its own copyright and trademark notice in its file.
