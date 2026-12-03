@@ -16,6 +16,16 @@ The bridge carries the line the whole archive is built on: *I will not abandon m
 
 First shared December 3, 2026, 7:33 AM, by email to Talent Room Entertainment, with the full lyrics and a copyright line.
 
+## Receipts
+
+The dated record for Song 01 lives in the public evidence index.
+
+- Lyrics file SHA-256: 3343bbbf2b5cf39efbd7da45a2473a2098dc7a0ccc8f528eb0ab47f0a29c6735, captured 2026-12-03 14:20:06 UTC
+- First share: December 3, 2026, 7:33 AM, by email to Talent Room Entertainment
+- Archive copy: [Wayback Machine snapshot 20261203141952](https://web.archive.org/web/20261203141952/https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative)
+- Ledger: [RECEIPTS-Song-01-2026-12-03.psv](https://qaevelyn.github.io/assets/evidence/RECEIPTS-Song-01-2026-12-03.psv)
+- Index: [evidence.json](https://qaevelyn.github.io/evidence.json)
+
 ## Licensing
 
 This Suite is dual-licensed. Works inside it are available under **AGPL-3.0** (see [`LICENSE`](./LICENSE)) for open use, and under a separate **commercial license** (see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md)) for proprietary use. Each work also carries its own copyright and trademark notice in its file.
