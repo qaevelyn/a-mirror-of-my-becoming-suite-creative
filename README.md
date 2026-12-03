@@ -6,7 +6,7 @@ Creative works under A Mirror of My Becoming™. This Suite is a container, not 
 
 | Work | Form | Status |
 |---|---|---|
-| **Song 01 — I Didn't Go** | Lyrics | Published · [read](./works/song-01-i-didnt-go/I-DIDNT-GO-lyrics.md) |
+| **Song 01 — I Didn't Go** | Lyrics | Published · [read](./I-DIDNT-GO-lyrics.md) |
 
 ## About this Suite
 
