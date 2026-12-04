@@ -21,9 +21,14 @@ The bridge of "I Didn't Go" carries the line the whole archive is built on: *I w
 
 ## Licensing
 
-This Suite is dual-licensed. Works inside it are available under **AGPL-3.0** (see [`LICENSE`](./LICENSE)) for open use, and under a separate **commercial license** (see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md)) for proprietary use. Each work also carries its own copyright and trademark notice in its file.
+This Suite is dual-licensed by layer. As the medium changes, the license expands and contracts to keep up.
 
-If you are a classroom, study group, or non-profit using this to teach people for free: you are already covered by AGPL-3.0 — no commercial license needed.
+- **Creative layer** — lyrics, audio, artwork: **CC BY-NC-ND 4.0**. Share freely with credit; no commercial use; no remixes or derivatives without written permission.
+- **Data layer** — MIDI, production charts, and other data/production files: **CC BY 4.0**. Reuse and adapt freely with credit.
+
+Each work carries its own copyright notice, DOI, and this dual-license statement in the file. For commercial permission on the creative layer, see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md) or contact evelyn.caro.cloud@gmail.com.
+
+Software in the ship repositories remains dual-licensed under AGPL-3.0 and a commercial license; see each ship's own `LICENSE` files.
 
 ## Part of
 
