@@ -7,6 +7,9 @@ Creative works under A Mirror of My Becoming™. This Suite is a container, not 
 | Work | Form | Status |
 |---|---|---|
 | **Song 01 — I Didn't Go** | Lyrics | Published · [read](./I-DIDNT-GO-lyrics.md) |
+| **Song 02 — Nothing** | Lyrics | Published · [read](./NOTHING-lyrics.pdf) |
+| **Song 03 — The Blueprint** | Lyrics | Published · [read](./THE-BLUEPRINT-lyrics.pdf) |
+| **Song 04 — Collect Call** | Lyrics | Published · [read](./COLLECT-CALL-lyrics.pdf) |
 
 ## About this Suite
 
