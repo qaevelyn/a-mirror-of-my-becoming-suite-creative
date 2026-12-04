@@ -6,7 +6,7 @@ Creative works under A Mirror of My Becoming™. This Suite is a container, not 
 
 | Work | Form | Status |
 |---|---|---|
-| **Song 01 — I Didn't Go** | Lyrics | Published · [read](./I-DIDNT-GO-lyrics.pdf) |
+| **Song 01 — I Didn't Go** | Lyrics | Published · [read](./[I-DIDNT-GO-lyrics.pdf](https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-creative/blob/main/SONG%2001%20%E2%80%94%20%22I%20DIDNT%20GO%22%20-%20lyrics.pdf)) |
 | **Song 02 — Nothing** | Lyrics | Published · [read](./SONG%2002%20%E2%80%94%20%22NOTHING%22%20-%20lyrics.pdf) |
 | **Song 03 — The Blueprint** | Lyrics | Published · [read](./SONG%2003%20%E2%80%94%20%22THE%20BLUEPRINT%22%20-%20lyrics.pdf) |
 | **Song 04 — Collect Call** | Lyrics | Published · [read](./SONG%2004%20%E2%80%94%20%22COLLECT%20CALL%22%20-%20lyrics.pdf) |
