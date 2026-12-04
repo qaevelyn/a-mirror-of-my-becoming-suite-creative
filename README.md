@@ -6,20 +6,20 @@ Creative works under A Mirror of My Becoming™. This Suite is a container, not 
 
 | Work | Form | Status |
 |---|---|---|
-| Song 01 — "I Didn't Go" | Lyrics | Published · [read](./song-01-i-didnt-go.pdf) |
-| Song 02 — "Nothing" | Lyrics | Published · [read](./song-02-nothing.pdf) |
-| Song 03 — "The Blueprint" | Lyrics | Published · [read](./song-03-the-blueprint.pdf) |
-| Song 04 — "Collect Call" | Lyrics | Published · [read](./song-04-collect-call.pdf) |
-| Song 05 — "Where Was the Flexibility" | Lyrics | Published · [read](./song-05-where-was-the-flexibility.pdf) |
-| Song 06 — "Then I Passed" | Lyrics | Published · [read](./song-06-then-i-passed.pdf) |
-| Song 07 — "I Caught It on Paper" | Lyrics | Published · [read](./song-07-i-caught-it-on-paper.pdf) |
+| Song 01 — "I Didn't Go" | Lyrics | Published · [read](<SONG 01 — "I DIDNT GO" - lyrics.pdf>) |
+| Song 02 — "Nothing" | Lyrics | Published · [read](<SONG 02 — "NOTHING" - lyrics.pdf>) |
+| Song 03 — "The Blueprint" | Lyrics | Published · [read](<SONG 03 — "THE BLUEPRINT" - lyrics.pdf>) |
+| Song 04 — "Collect Call" | Lyrics | Published · [read](<SONG 04 — "COLLECT CALL" - lyrics.pdf>) |
+| Song 05 — "Where Was the Flexibility" | Lyrics | Published · [read](<Song 05 — "Where Was the Flexibility".pdf>) |
+| Song 06 — "Then I Passed" | Lyrics | Published · [read](<Song 06 — "Then I Passed".pdf>) |
+| Song 07 — "I Caught It on Paper" | Lyrics | Published · [read](<Song 07 — "I Caught It on Paper".pdf>) |
 | "A Mirror of My Becoming" (title track) | Lyrics | In progress — unnumbered until complete |
 
 ## About this Suite
 
 The Suite exists because the archive needed a place for the things that aren't ships and aren't white papers. The ships hold software and study materials. The papers hold the record. The Suite holds the creative work — the part of the practice that isn't documentation and isn't code.
 
-The first piece was written as an answer to Glenn Jones's "Here I Go Again." The set that follows turns the blueprint written on a birthday into music: the body's signal, the gift given to oneself, and the grandfather who answered every call and started the tradition that landed on the speaker. Together they are the dream made into songs.
+The first piece was written as an answer to Glenn Jones's [Here I Go Again](https://www.youtube.com/watch?v=Px58y6wI3rE&list=OLAK5uy_k5zd6FsJhfc--FJCc4EL21izZ6wncKyFQ&index=1). The set that follows turns the blueprint written on a birthday into music: the body's signal, the gift given to oneself, and the grandfather who answered every call and started the tradition that landed on the speaker. Together they are the dream made into songs.
 
 The bridge of the first song carries the line the whole archive is built on: *I will not abandon myself, just to not be alone.*
 
@@ -30,7 +30,7 @@ This Suite is dual-licensed by layer. As the medium changes, the license expands
 - **Creative layer** — lyrics, audio, artwork: **CC BY-NC-ND 4.0**. Share freely with credit; no commercial use; no remixes or derivatives without written permission.
 - **Data layer** — MIDI, production charts, and other data/production files: **CC BY 4.0**. Reuse and adapt freely with credit.
 
-Each work carries its own copyright notice, DOI, and this dual-license statement in the file. For commercial permission on the creative layer, see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md) or contact evelyn.caro.cloud@gmail.com.
+The full terms are in [`LICENSE`](./LICENSE) and [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md). Each work also carries its own copyright notice, DOI, and license statement in the file.
 
 Software in the ship repositories remains dual-licensed under AGPL-3.0 and a commercial license; see each ship's own LICENSE files.
 
