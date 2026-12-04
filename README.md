@@ -6,18 +6,22 @@ Creative works under A Mirror of My Becoming™. This Suite is a container, not 
 
 | Work | Form | Status |
 |---|---|---|
-| **Song 01 — "I Didn't Go"** | Lyrics | Published · [read](./SONG%2001%20%E2%80%94%20%22I%20DIDNT%20GO%22%20-%20lyrics.pdf) |
-| **Song 02 — "Nothing"** | Lyrics | Published · [read](./SONG%2002%20%E2%80%94%20%22NOTHING%22%20-%20lyrics.pdf) |
-| **Song 03 — "The Blueprint"** | Lyrics | Published · [read](./SONG%2003%20%E2%80%94%20%22THE%20BLUEPRINT%22%20-%20lyrics.pdf) |
-| **Song 04 — "Collect Call"** | Lyrics | Published · [read](./SONG%2004%20%E2%80%94%20%22COLLECT%20CALL%22%20-%20lyrics.pdf) |
+| Song 01 — "I Didn't Go" | Lyrics | Published · [read](./song-01-i-didnt-go.pdf) |
+| Song 02 — "Nothing" | Lyrics | Published · [read](./song-02-nothing.pdf) |
+| Song 03 — "The Blueprint" | Lyrics | Published · [read](./song-03-the-blueprint.pdf) |
+| Song 04 — "Collect Call" | Lyrics | Published · [read](./song-04-collect-call.pdf) |
+| Song 05 — "Where Was the Flexibility" | Lyrics | Published · [read](./song-05-where-was-the-flexibility.pdf) |
+| Song 06 — "Then I Passed" | Lyrics | Published · [read](./song-06-then-i-passed.pdf) |
+| Song 07 — "I Caught It on Paper" | Lyrics | Published · [read](./song-07-i-caught-it-on-paper.pdf) |
+| "A Mirror of My Becoming" (title track) | Lyrics | In progress — unnumbered until complete |
 
 ## About this Suite
 
-The Suite exists because the archive needed a place for the things that aren't ships and aren't white papers. The ships hold software and study materials. The papers hold the record. The Suite holds the creative work — the part of the practice that isn't documentation and isn't code. The first piece is a song written on December 3, 2026, as an answer to Glenn Jones's "Here I Go Again." It is called **"I Didn't Go"**, and it is the woman who doesn't go: older, wiser, still lonely, still choosing herself.
+The Suite exists because the archive needed a place for the things that aren't ships and aren't white papers. The ships hold software and study materials. The papers hold the record. The Suite holds the creative work — the part of the practice that isn't documentation and isn't code.
 
-The set that follows — **"Nothing"**, **"The Blueprint"**, and **"Collect Call"** — turns the July 19, 2026 blueprint into music. Nothing is the body's signal. The Blueprint is the birthday gift you gave yourself. Collect Call is the grandfather who answered every call and started the tradition that landed on you. Together they are the dream made into songs.
+The first piece was written as an answer to Glenn Jones's "Here I Go Again." The set that follows turns the blueprint written on a birthday into music: the body's signal, the gift given to oneself, and the grandfather who answered every call and started the tradition that landed on the speaker. Together they are the dream made into songs.
 
-The bridge of "I Didn't Go" carries the line the whole archive is built on: *I will not abandon myself, just to not be alone.*
+The bridge of the first song carries the line the whole archive is built on: *I will not abandon myself, just to not be alone.*
 
 ## Licensing
 
@@ -28,7 +32,7 @@ This Suite is dual-licensed by layer. As the medium changes, the license expands
 
 Each work carries its own copyright notice, DOI, and this dual-license statement in the file. For commercial permission on the creative layer, see [`LICENSE-COMMERCIAL.md`](./LICENSE-COMMERCIAL.md) or contact evelyn.caro.cloud@gmail.com.
 
-Software in the ship repositories remains dual-licensed under AGPL-3.0 and a commercial license; see each ship's own `LICENSE` files.
+Software in the ship repositories remains dual-licensed under AGPL-3.0 and a commercial license; see each ship's own LICENSE files.
 
 ## Part of
 
